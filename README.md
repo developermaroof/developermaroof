@@ -1,15 +1,16 @@
 <!--
-Maroof Qureshi, Software Engineer (Full-Stack)
+Maroof Qureshi, Software Engineer (Full-Stack) · AI Engineer · Product Engineer
 AI Agents & LLM Apps | Next.js | TypeScript | Node.js | PostgreSQL / Supabase | Redis
 Upwork Top Rated | Based in Hyderabad, Pakistan
 Portfolio: https://www.developermaroof.com
 -->
 
 <div align="center">
-  <img src="./banner.png" alt="Maroof Qureshi, Software Engineer (Full-Stack)" width="100%" />
+  <img src="./banner.png" alt="Maroof Qureshi, Software Engineer (Full-Stack), AI Engineer and Product Engineer" width="100%" />
 </div>
 
-<h3 align="center">Software Engineer (Full-Stack) &nbsp;|&nbsp; AI Agents &amp; LLM Apps &nbsp;|&nbsp; Next.js, TypeScript, Node.js</h3>
+<h3 align="center">Software Engineer (Full-Stack) &nbsp;·&nbsp; AI Engineer &nbsp;·&nbsp; Product Engineer</h3>
+<p align="center">AI agents, LLM apps and SaaS products with Next.js, TypeScript and Node.js</p>
 
 <p align="center">
   <a href="https://www.developermaroof.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=5B8DEF" /></a>&nbsp;
@@ -19,15 +20,18 @@ Portfolio: https://www.developermaroof.com
   <a href="https://www.youtube.com/@developermaroof_official"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-000?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" /></a>
 </p>
 
+<p align="center"><b>Open to:</b> Software Engineer, AI Engineer and Product Engineer roles (remote, hybrid or onsite) and freelance projects</p>
+
 ## About
 
-I'm a Software Engineer (Full-Stack) with 3 years of experience designing, building and deploying production web apps with **Next.js, TypeScript, Node.js, PostgreSQL/Supabase and Redis**. I designed and built 4 agentic AI builders for an AI-powered business marketplace, and I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia. My work covers system design, frontend architecture, backend APIs, authentication, databases, caching, deployment and production debugging.
+I'm a software engineer (full-stack) working as an AI engineer and product engineer, with 3 years of production experience in **Next.js, TypeScript, Node.js, PostgreSQL/Supabase and Redis**. At SellAnyBiz, an AI-powered business marketplace, I took the product from a single general AI chat to 4 feature-specific AI agents (Listing, Document, Data Room and Deal builders), designing and building them myself from idea to production. I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia, covering system design, frontend architecture, backend APIs, authentication, databases, caching, deployment and production debugging.
 
 Based in **Hyderabad, Pakistan**, working remotely with international teams. Top Rated on Upwork with 100% Job Success and 5-star client reviews.
 
 ## Core Expertise
 
-- **AI agents and LLM apps**: tool calling, agentic workflows and MCP servers
+- **AI engineering**: LLM agents with tool calling, scoped read/write permissions, agentic workflows and MCP servers
+- **Product engineering**: owning features end to end, from design and UX to deployment and iteration
 - **System design and deployment** (Vercel, Docker, AWS, Cloudflare)
 - **Full-stack SaaS & marketplace development**
 - **Next.js / React product engineering**
@@ -73,7 +77,8 @@ An AI-powered marketplace for business buyers, sellers, brokers, and professiona
 
 **Areas of work**
 
-- Designed and built all 4 agentic AI builders (Listing, Document, Data Room and Deal). Each has an AI chat panel with read and write tools that update the builder UI in real time, plus a live activity timeline instead of a progress bar
+- Designed and built all 4 agentic AI builders (Listing, Document, Data Room and Deal), replacing a single general AI chat. Each agent is scoped to its own feature and listing: it can read the other builders' knowledge but only writes to its own, using read/write tools that update the builder UI in real time, with a live activity timeline instead of a progress bar
+- AI-powered search filters
 - Secure data rooms
 - Collaborative Document Builder and report generation workflows
 - Real-time communication
@@ -195,7 +200,7 @@ Also published as a free Agent Skill ("Job Application Tracker") on the Agensi m
 
 <div align="center">
 
-**Available for remote Software Engineer (Full-Stack) roles and freelance projects.**
+**Open to Software Engineer (Full-Stack), AI Engineer and Product Engineer roles and freelance projects.**
 
 [Portfolio](https://www.developermaroof.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/developermaroof) &nbsp;·&nbsp; [Upwork](https://www.upwork.com/freelancers/developermaroof) &nbsp;·&nbsp; [Email](mailto:maroof@developermaroof.com) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@developermaroof_official)
 
