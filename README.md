@@ -28,7 +28,7 @@ Portfolio: https://www.developermaroof.com
 
 ## About
 
-I'm a software engineer (full-stack) working as an AI engineer and product engineer, with 3 years of production experience. I take features from idea to production, and I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia.
+I'm a software engineer (full-stack) working as an AI engineer and product engineer, with 3 years of production experience in Next.js, TypeScript, Node.js and PostgreSQL/Supabase. I take features from idea to production, and I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia.
 
 Based in **Hyderabad, Pakistan**, working remotely with international teams. Top Rated on Upwork with 100% Job Success and 5-star client reviews.
 
@@ -99,7 +99,7 @@ An AI-powered marketplace for business buyers, sellers, brokers, and professiona
 
 Full-stack engineering on a news platform as Senior Software Engineer.
 
-**Technologies:** `PostgreSQL` `MongoDB` `AWS CloudFront` `Cloudflare`
+**Technologies:** `PostgreSQL` `MongoDB` `Firebase` `AWS CloudFront` `Cloudflare`
 
 **Areas of work**
 
@@ -217,7 +217,7 @@ Also published as a free Agent Skill ("Job Application Tracker") on the Agensi m
 - **Article:** [What Is an MCP Server? Explained With the One I Built](https://medium.com/@developermaroof/what-is-an-mcp-server-explained-with-the-one-i-built-3d6f18d5aca2)
 - **Article:** [nextTick or Promise: Which One Runs First in Node.js?](https://medium.com/@developermaroof/nexttick-or-promise-which-one-runs-first-in-node-js-cc1a719f07a5)
 - **Event loop Shorts:** [Part 1](https://youtube.com/shorts/-BhcVH6_OQs), [Part 2](https://youtube.com/shorts/NzLsy2MFOYA), [Part 3](https://youtube.com/shorts/VhGKdZonknw)
-- **Course:** [JavaScript course on YouTube](https://www.youtube.com/@developermaroof_official) (38 lessons)
+- **Course:** [JavaScript course on YouTube](https://www.youtube.com/playlist?list=PLi5ZVIOBxa-mq0FgZpoMV6Rz1EfjszXOQ) (38 lessons)
 - **Free PDF:** [10 JavaScript output questions](https://developermaroof.gumroad.com/l/javascript-output-questions-free)
 
 ---
