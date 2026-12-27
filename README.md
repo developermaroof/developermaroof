@@ -28,7 +28,7 @@ Portfolio: https://www.developermaroof.com
 
 ## About
 
-I'm a software engineer (full-stack) working as an AI engineer and product engineer, with 3 years of production experience in **Next.js, TypeScript, Node.js, PostgreSQL/Supabase and Redis**. At SellAnyBiz, an AI-powered business marketplace, I took the product from a single general AI chat to 4 feature-specific AI agents (Listing, Document, Data Room and Deal builders), designing and building them myself from idea to production. I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia, covering system design, frontend architecture, backend APIs, authentication, databases, caching, deployment and production debugging.
+I'm a software engineer (full-stack) working as an AI engineer and product engineer, with 3 years of production experience. I take features from idea to production, and I've shipped SaaS, marketplace, CMS and real-time products for teams and clients in the UAE, Singapore, Lebanon and Australia.
 
 Based in **Hyderabad, Pakistan**, working remotely with international teams. Top Rated on Upwork with 100% Job Success and 5-star client reviews.
 
@@ -36,16 +36,10 @@ Based in **Hyderabad, Pakistan**, working remotely with international teams. Top
 
 - **AI engineering**: LLM agents with tool calling, scoped read/write permissions, agentic workflows and MCP servers
 - **Product engineering**: owning features end to end, from design and UX to deployment and iteration
-- **System design and deployment** (Vercel, Docker, AWS, Cloudflare)
-- **Full-stack SaaS & marketplace development**
-- **Next.js / React product engineering**
-- **Node.js APIs and backend integrations**
-- **PostgreSQL / Supabase data architecture**
-- **Authentication & authorization**
-- **Redis caching and background processing**
-- **Real-time / WebSocket applications**
-- **Headless CMS architecture** (Sanity / GROQ)
-- **Production debugging & performance optimization**
+- **Full-stack SaaS and marketplace development**: Next.js, React and Node.js, with authentication and real-time features
+- **APIs and data**: Node.js APIs, PostgreSQL / Supabase data architecture, Redis caching and background processing
+- **System design and deployment**: Vercel, Docker, AWS and Cloudflare, plus production debugging and performance work
+- **Headless CMS architecture**: Sanity and GROQ
 
 ## Tech Stack
 
@@ -54,10 +48,10 @@ Based in **Hyderabad, Pakistan**, working remotely with international teams. Top
 | **Languages** | `JavaScript` `TypeScript` `HTML/CSS` |
 | **Frontend** | `React` `Next.js` `Tailwind CSS` `shadcn/ui` `TanStack Query` `Zustand` |
 | **Backend** | `Node.js` `Express` `ElysiaJS` `Bun` `REST APIs` `WebSocket` |
-| **Data** | `PostgreSQL` `Supabase` `Redis` `MongoDB` |
-| **AI** | `LLM integrations` `OpenAI API` `Tool calling` `Agentic workflows` `MCP (Model Context Protocol)` `Claude Code` |
+| **Data** | `PostgreSQL` `Supabase` `Redis` `MongoDB` `Firebase` |
+| **AI** | `LLM integrations` `OpenAI API` `Vercel AI SDK` `Tool calling` `Agentic workflows` `MCP (Model Context Protocol)` `Agent Skills` `n8n` `Claude Code` |
 | **Testing** | `Vitest` `Jest` `React Testing Library` `Playwright` |
-| **Infrastructure** | `Docker` `AWS` `Vercel` `Cloudflare` `Git / GitHub` |
+| **Infrastructure** | `Docker` `AWS` `Vercel` `Cloudflare` `Git / GitHub` `GitHub Actions (CI)` |
 | **CMS / Platforms** | `Sanity CMS` `GROQ` `WordPress` `Elementor Pro` |
 
 ## Professional Experience
@@ -89,8 +83,13 @@ An AI-powered marketplace for business buyers, sellers, brokers, and professiona
 - Stripe payments and subscription plans
 - WhatsApp API integration, with inbound and outbound messages tied to in-platform conversations
 - LinkedIn integration
+- OneDrive integration
 - Authentication, authorization, and caching
 - Production debugging, performance work, and UI/UX improvements
+
+**Engineering highlight:** the AI agent said "Done", but the form had not changed. I fixed it with one shared store for the chat and the form, made the agent re-read the data after each write, and added a Playwright test. [Read the story →](https://medium.com/@developermaroof/my-ai-agent-said-done-nothing-had-changed-2ae8cf737904)
+
+[Case study →](https://www.developermaroof.com/projects/sellanybiz)
 
 > *"Very trustworthy and hardworking."*
 >
@@ -105,10 +104,14 @@ Full-stack engineering on a news platform as Senior Software Engineer.
 **Areas of work**
 
 - Frontend and backend development
-- Breaking News and dashboard work
+- Breaking News and dashboard work, including satellite map overlay layers in the Breaking News tools
+- Google services and maps integrations
+- Firebase usage-quota fixes
 - Involvement in the MongoDB-to-PostgreSQL migration
 - Performance and infrastructure work involving AWS CloudFront and Cloudflare
 - Production debugging
+
+[Case study →](https://www.developermaroof.com/projects/961)
 
 > *"Maroof is great to work with, very patient and responsive. You feel he is part of the in-house team, giving ideas and suggestions."*
 >
@@ -133,7 +136,8 @@ Ongoing work as Senior Sanity Developer, building and maintaining websites for C
 >
 > \- **Dowan Kim**, CEO, ClickShare Media Ventures (Upwork review)
 
-### HuboWeb Technologies: Frontend development and team support
+<details>
+<summary><b>HuboWeb Technologies: Frontend development and team support</b></summary>
 
 Frontend Developer at HuboWeb, building client and internal web apps with Next.js and TypeScript, and supporting the junior developers on the team.
 
@@ -141,7 +145,7 @@ Frontend Developer at HuboWeb, building client and internal web apps with Next.j
 
 **Areas of work**
 
-- Trounce, an AI social media scheduling platform
+- Trounce, an AI social media scheduling platform ([Case study →](https://www.developermaroof.com/projects/trounce-app))
 - HuboWeb's company website
 - An internal management tool for developer check-ins
 - The Wonhost Telecommunications call-center website
@@ -151,7 +155,10 @@ Frontend Developer at HuboWeb, building client and internal web apps with Next.j
 >
 > \- **Akhtar Abbas**, Team Lead, HuboWeb Technologies (LinkedIn recommendation)
 
-### Devnito: Frontend to full-stack development
+</details>
+
+<details>
+<summary><b>Devnito: Frontend to full-stack development</b></summary>
 
 Joined as a Frontend Developer in February 2024 and was promoted to Full-Stack Developer in February 2025.
 
@@ -159,7 +166,7 @@ Joined as a Frontend Developer in February 2024 and was promoted to Full-Stack D
 
 **Areas of work**
 
-- Tailor Tap, a trilingual tailoring and measurement app
+- Tailor Tap, a trilingual tailoring and measurement app ([Case study →](https://www.developermaroof.com/projects/tailor-tap))
 - Several versions of Devnito's own website, plus many other websites
 - Frontend, APIs, authentication and deployment
 
@@ -167,7 +174,10 @@ Joined as a Frontend Developer in February 2024 and was promoted to Full-Stack D
 >
 > \- **Junaid Qureshi**, CEO, Devnito (LinkedIn recommendation)
 
-### Upwork: International client work
+</details>
+
+<details>
+<summary><b>Upwork: International client work</b></summary>
 
 Production web applications for international clients as a Top Rated freelancer.
 
@@ -181,6 +191,8 @@ Production web applications for international clients as a Top Rated freelancer.
 **Example: real-time video calling platform.** A production real-time video conferencing app built with WebRTC for an Australian client. 5-star rated engagement.
 
 `JavaScript` `Tailwind CSS` `AWS` `WebRTC`
+
+</details>
 
 <sub>Most production work is maintained in private client/company repositories; selected implementation details and case studies are available through my portfolio. Client names and links are omitted where confidentiality applies.</sub>
 
@@ -198,13 +210,19 @@ An MCP (Model Context Protocol) server that lets Claude track job applications. 
 
 Also published as a free Agent Skill ("Job Application Tracker") on the Agensi marketplace.
 
-[View repository →](https://github.com/developermaroof/mcp-job-tracker)
+[View repository →](https://github.com/developermaroof/mcp-job-tracker) &nbsp;·&nbsp; [Case study →](https://www.developermaroof.com/projects/job-tracker-mcp)
+
+## Writing and Teaching
+
+- **Article:** [What Is an MCP Server? Explained With the One I Built](https://medium.com/@developermaroof/what-is-an-mcp-server-explained-with-the-one-i-built-3d6f18d5aca2)
+- **Article:** [nextTick or Promise: Which One Runs First in Node.js?](https://medium.com/@developermaroof/nexttick-or-promise-which-one-runs-first-in-node-js-cc1a719f07a5)
+- **Event loop Shorts:** [Part 1](https://youtube.com/shorts/-BhcVH6_OQs), [Part 2](https://youtube.com/shorts/NzLsy2MFOYA), [Part 3](https://youtube.com/shorts/VhGKdZonknw)
+- **Course:** [JavaScript course on YouTube](https://www.youtube.com/@developermaroof_official) (38 lessons)
+- **Free PDF:** [10 JavaScript output questions](https://developermaroof.gumroad.com/l/javascript-output-questions-free)
 
 ---
 
 <div align="center">
-
-**Open to Software Engineer (Full-Stack), AI Engineer and Product Engineer roles and freelance projects.**
 
 [Portfolio](https://www.developermaroof.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/developermaroof) &nbsp;·&nbsp; [Upwork](https://www.upwork.com/freelancers/developermaroof) &nbsp;·&nbsp; [Email](mailto:maroof@developermaroof.com) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@developermaroof_official) &nbsp;·&nbsp; [Medium](https://medium.com/@developermaroof) &nbsp;·&nbsp; [X](https://x.com/developermaroof) &nbsp;·&nbsp; [Gumroad](https://developermaroof.gumroad.com) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/developer_maroof) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/developermaroofpage) &nbsp;·&nbsp; [TikTok](https://www.tiktok.com/@developermaroof_official) &nbsp;·&nbsp; [WhatsApp Channel](https://whatsapp.com/channel/0029VbEdzfy7T8bfKBfooK0m)
 
