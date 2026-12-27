@@ -17,7 +17,11 @@ Portfolio: https://www.developermaroof.com
   <a href="https://linkedin.com/in/developermaroof"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" /></a>&nbsp;
   <a href="mailto:maroof@developermaroof.com"><img alt="Email" src="https://img.shields.io/badge/Email-000?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" /></a>&nbsp;
   <a href="https://www.upwork.com/freelancers/developermaroof"><img alt="Upwork Top Rated, 100% Job Success" src="https://img.shields.io/badge/Upwork-Top_Rated_%7C_100%25_Job_Success-000?style=for-the-badge&amp;logo=upwork&amp;logoColor=6fda44&amp;labelColor=000" /></a>&nbsp;
-  <a href="https://www.youtube.com/@developermaroof_official"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-000?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" /></a>
+  <a href="https://www.youtube.com/@developermaroof_official"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-000?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" /></a>&nbsp;
+  <a href="https://medium.com/@developermaroof"><img alt="Medium" src="https://img.shields.io/badge/Medium-000?style=for-the-badge&amp;logo=medium&amp;logoColor=FFFFFF" /></a>&nbsp;
+  <a href="https://x.com/developermaroof"><img alt="X" src="https://img.shields.io/badge/X-000?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" /></a>&nbsp;
+  <a href="https://developermaroof.gumroad.com"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-000?style=for-the-badge&amp;logo=gumroad&amp;logoColor=FF90E8" /></a>&nbsp;
+  <a href="https://whatsapp.com/channel/0029VbEdzfy7T8bfKBfooK0m"><img alt="WhatsApp Channel" src="https://img.shields.io/badge/WhatsApp_Channel-000?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" /></a>
 </p>
 
 <p align="center"><b>Open to:</b> Software Engineer, AI Engineer and Product Engineer roles (remote, hybrid or onsite) and freelance projects</p>
@@ -202,7 +206,7 @@ Also published as a free Agent Skill ("Job Application Tracker") on the Agensi m
 
 **Open to Software Engineer (Full-Stack), AI Engineer and Product Engineer roles and freelance projects.**
 
-[Portfolio](https://www.developermaroof.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/developermaroof) &nbsp;·&nbsp; [Upwork](https://www.upwork.com/freelancers/developermaroof) &nbsp;·&nbsp; [Email](mailto:maroof@developermaroof.com) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@developermaroof_official)
+[Portfolio](https://www.developermaroof.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/developermaroof) &nbsp;·&nbsp; [Upwork](https://www.upwork.com/freelancers/developermaroof) &nbsp;·&nbsp; [Email](mailto:maroof@developermaroof.com) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@developermaroof_official) &nbsp;·&nbsp; [Medium](https://medium.com/@developermaroof) &nbsp;·&nbsp; [X](https://x.com/developermaroof) &nbsp;·&nbsp; [Gumroad](https://developermaroof.gumroad.com) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/developer_maroof) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/developermaroofpage) &nbsp;·&nbsp; [TikTok](https://www.tiktok.com/@developermaroof_official) &nbsp;·&nbsp; [WhatsApp Channel](https://whatsapp.com/channel/0029VbEdzfy7T8bfKBfooK0m)
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=developermaroof&amp;color=5B8DEF&amp;style=flat-square&amp;label=Profile+Views" />
 
